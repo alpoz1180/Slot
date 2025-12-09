@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Başlangıç/Yükleme Ekranı</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        .glow {
+            text-shadow: 0 0 8px rgba(212, 17, 49, 0.6), 0 0 20px rgba(212, 17, 49, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display">
+<div class="relative flex h-screen w-full flex-col group/design-root overflow-hidden">
+<div class="absolute inset-0 z-0 opacity-10">
+<img alt="Abstract blurred background with geometric patterns resembling a casino interior" class="h-full w-full object-cover" data-alt="Abstract blurred background with geometric patterns resembling a casino interior" src="https://lh3.googleusercontent.com/aida-public/AB6AXuChXhf-6Na6dr5wSBHGj3TqOubrMQp_OQkIZcASeEQ8JIQQsD_7wyb72h2FY55NWyOp1d8eUQfQ3XyNrCbynmoAAN4ZBzkhph26aN6BCV2R02aombJmdNgs229Q3rdU1plCMpw5mOpU5O2DhL_S06_6D6GhQJ2Bt_1s2RaZdUIwundhbuNZgF8fsd2H3KNBV3o9JauDy8wkmTW_gUwoxu-5aeQn8FtGfDbs2XnYSgfV6OGImMJMTwUHPwLx_OQHEL04mUbeGBNN12U"/>
+</div>
+<div class="relative layout-container flex h-full grow flex-col justify-center items-center p-4">
+<div class="layout-content-container flex flex-col w-full max-w-xl flex-1 justify-center items-center text-center">
+<!-- HeadlineText component modified -->
+<h1 class="text-white text-5xl md:text-7xl font-bold tracking-wider uppercase glow pb-8">
+                    Spin Royale
+                </h1>
+<div class="w-full max-w-md px-4 py-6">
+<!-- ProgressBar component modified -->
+<div class="flex flex-col gap-3">
+<div class="flex gap-4 justify-between items-center">
+<p class="text-white/80 text-base font-medium leading-normal">Spinning up the reels...</p>
+<p class="text-white text-sm font-semibold leading-normal">100%</p>
+</div>
+<div class="rounded-full bg-[#67323b] w-full">
+<div class="h-2.5 rounded-full bg-primary" style="width: 100%;"></div>
+</div>
+</div>
+<!-- SingleButton component modified -->
+<div class="flex pt-12 justify-center">
+<button class="flex w-full sm:w-auto min-w-[200px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 px-8 bg-primary text-white text-lg font-bold leading-normal tracking-widest uppercase transition-transform transform hover:scale-105">
+<span class="truncate">Start Game</span>
+</button>
+</div>
+</div>
+</div>
+<footer class="w-full py-6">
+<!-- MetaText component modified -->
+<p class="text-[#c9929b]/60 text-xs font-normal leading-normal text-center">For entertainment purposes only. Must be 18+ to play. © 2024 Spin Royale Games</p>
+</footer>
+</div>
+</div>
+</body></html>

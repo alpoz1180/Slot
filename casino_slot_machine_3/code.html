@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Casino Slot Makinesi - Kol Revizyonu V3</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style type="text/tailwindcss">
+        @keyframes shimmer {
+            0% {
+                background-position: -1000px 0;
+            }
+            100% {
+                background-position: 1000px 0;
+            }
+        }
+        .animate-shimmer {
+            animation: shimmer 5s infinite linear;
+            background: linear-gradient(to right, #f6e05e 20%, #e6a72c 40%, #f6e05e 60%, #e6a72c 80%);
+            background-size: 200% auto;
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+        }
+        .theme-select-group:hover .theme-options {
+            display: block;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                    },
+                    fontFamily: {
+                        "display": ["Be Vietnam Pro", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-display">
+<div class="relative flex min-h-screen w-full flex-col bg-background-light dark:bg-background-dark group/design-root overflow-x-hidden" data-active-theme="anime-girl">
+<div class="layout-container flex h-full grow flex-col">
+<div class="px-4 md:px-10 lg:px-20 xl:px-40 flex flex-1 justify-center py-5">
+<div class="layout-content-container flex flex-col max-w-[960px] flex-1">
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-white/10 px-4 sm:px-10 py-3">
+<div class="flex items-center gap-4 text-white">
+<div class="size-6 text-primary">
+<svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-white text-lg font-bold leading-tight tracking-[-0.015em]">Casino Royale</h2>
+</div>
+<div class="flex flex-1 justify-end items-center gap-4 sm:gap-8">
+<div class="flex items-center gap-9"><a class="text-white text-sm font-medium leading-normal" href="#">Balance: $1,250.00</a></div>
+<button class="flex max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-white/5 hover:bg-white/10 text-white gap-2 text-sm font-bold leading-normal tracking-[0.015em] min-w-0 px-2.5">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</header>
+<main class="flex-grow flex flex-col items-center justify-center py-6">
+<div class="w-full flex flex-col items-center justify-center text-center p-4 rounded-xl bg-black/20 mb-6 border-2 border-yellow-400/50 shadow-lg shadow-yellow-500/20 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+<div class="absolute -top-1/2 -left-1/2 w-[200%] h-[200%] bg-gradient-radial from-yellow-400/20 via-yellow-400/5 to-transparent animate-spin [animation-duration:8s]"></div>
+<div class="relative z-10">
+<h3 class="text-lg font-bold uppercase tracking-widest text-yellow-300">Mega Jackpot</h3>
+<p class="text-5xl md:text-6xl font-black tracking-tighter my-2 animate-shimmer">$1,250,347.50</p>
+<p class="text-sm text-white/80">Match 5 Diamonds for the Mega Jackpot!</p>
+</div>
+</div>
+<div class="flex w-full items-start justify-center gap-4">
+<div class="flex-1 w-full max-w-[800px]">
+<div class="flex justify-end items-center gap-2 mb-2 pr-4">
+<span class="text-sm text-white/70 font-medium">Theme:</span>
+<div class="relative inline-block text-left theme-select-group">
+<div>
+<button aria-expanded="true" aria-haspopup="true" class="inline-flex w-full justify-center gap-x-1.5 rounded-md bg-white/5 px-3 py-2 text-sm font-semibold text-white shadow-sm hover:bg-white/10" id="menu-button" type="button">
+                                                Anime Girl
+                                                <svg aria-hidden="true" class="-mr-1 h-5 w-5 text-gray-400" fill="currentColor" viewBox="0 0 20 20">
+<path clip-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" fill-rule="evenodd"></path>
+</svg>
+</button>
+</div>
+<div aria-labelledby="menu-button" aria-orientation="vertical" class="theme-options hidden absolute right-0 z-10 mt-2 w-56 origin-top-right rounded-md bg-zinc-800 shadow-lg ring-1 ring-black ring-opacity-5 focus:outline-none" role="menu" tabindex="-1">
+<div class="py-1" role="none">
+<a class="text-gray-300 block px-4 py-2 text-sm hover:bg-zinc-700" href="#" id="menu-item-0" role="menuitem" tabindex="-1">Classic Casino</a>
+<a class="text-gray-300 block px-4 py-2 text-sm hover:bg-zinc-700" href="#" id="menu-item-1" role="menuitem" tabindex="-1">Ancient Egypt</a>
+<a class="bg-primary/20 text-white block px-4 py-2 text-sm hover:bg-zinc-700" href="#" id="menu-item-2" role="menuitem" tabindex="-1">Anime Girl</a>
+</div>
+</div>
+</div>
+</div>
+<div class="w-full grow bg-background-light dark:bg-background-dark @container py-3">
+<div class="w-full gap-2 overflow-hidden bg-background-light dark:bg-background-dark @[480px]:gap-4 grid grid-cols-3 sm:grid-cols-5 aspect-video sm:aspect-[2/1] rounded-xl border border-white/10 p-4 shadow-2xl shadow-primary/20">
+<div class="theme-symbol-container w-full aspect-auto rounded-lg flex-1">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=classic]]/design-root:flex hidden" data-alt="A bright red cherry symbol for a slot machine." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBqQcjBYc6byNb9A7Cec9w5AcqRYm-ckhkAtmenypbOJvvrHiJEqddkEMuJsfOjM1PYPpYtWgR-g7Z1CNjbiXsG-_1s9cCtY1gQ6rWcvEy3i8bYTq13_YN7jw0TsoAkTXDZ7YSmrz5ZtOtaa1P_1Ip7M4QNM9tO701Jha6vjE7uvz-WMSBdFEh9dg1Hj7kvNr5Y1TNYcFU3-KCf-orud3WEyPSZRxraxWrjeuXCj96ZL5OypEjxUwWE5k7Sd43A0vrWIJtl4mJb1bc");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=ancient-egypt]]/design-root:flex hidden" data-alt="A golden pharaoh mask symbol for the Ancient Egypt slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBlzmSz0GeDgukR4CqM4aKS-7Tt4bTXnn9HNOg7cm4YBn71lQTtyAH18p8_ZaBMQdDpA_Za2xtoiQicrYTLGoSznqr9DRjMEYLNJFJJ01pAIF0kR9bbbRnSEHoLisHcf4EsYcSvWgYvn2cF5jjDURovLnm9ukaSoJ_Yfs2XMqJSa494NW3HawnKM_vEhlUK8lwKNiCb2dey5hkLfpSWXzmJECTdH7lYezMnueM6AI22lrBkQQmVP7Grnck-LMAn9cB0vGfkUruJH5s");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=anime-girl]]/design-root:flex hidden" data-alt="An anime girl with pink hair winking, a symbol for the Anime Girl slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAZPdX48qzAcen1hbdPlH34sZ8H4dL7rkFVDS1RodUxAIeKdQcuTz-xR3AMowz9PGaswuVTO-Z0R69xkOoFfto0YWKJzLHdwVdjtfwfsZpkKvhb_4Uq9TZZe_AOf3f2IXPZjk9PyzEo1bM7UlnNe9P2gqyaEMuSczHmlYoovM0hW792IdyZLjizuq12rFM1Hjw-DZigqyH5C7Im3b7h8MdHG3HWweON03DezItuUpfTJWQEZxZbyMq14-A6BUHvK3jNLuwJEFleGzI");'></div>
+</div>
+<div class="theme-symbol-container w-full aspect-auto rounded-lg flex-1">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=classic]]/design-root:flex hidden" data-alt="A golden bell symbol for a slot machine." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAEAvENNyty0brfbipM2B9xIfuqJn5jNcXIUdHyRgL3tylhOHEZ_gaZ9Q1ylYgTRtCQ0_tNJDNpeEd9QDZA3_2FHPmZfShy-odO6lhliW8YYpopqC0nrv6IC7CAVw4MLI76HbjnJxwTxcc3bi4WdyUQrgM7cAmBXYH7VXkNy3Mwh6tDnBkj9UIf2A1QGc0-89WHSk2LzydwZKr8L8GQjgVUo4FXM-6jKOZr0BI6a-LAN-sW3l8Y3s0yi3KFM63TozQzCaBfXLclE2U");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=ancient-egypt]]/design-root:flex hidden" data-alt="A golden scarab beetle symbol with intricate details for the Ancient Egypt slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBG0a3ZAyjr7exsxghROE05ATmFs4PQ6OLqphyP9T4TdTihrJbA4xHrCG4TE-kD0Eu8vruXdnbfcmGRAp4D2JdFAZFksRwK37jZodrSh7s3ep_YQD8d4EAZLiPXnwgJSt4OPFauBi2VI-REx4kz37f7sHITUbYy3hqQIXSAbW6WyGsRwK0Lgvy2z20soCqWQ-Kdn617tJTTrh8DSTl7VYLyHRt0GXLlFfqGvHIQnewU-IImlnI2HuizOXqiTFB7j9MTtonjxsBinrU");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=anime-girl]]/design-root:flex hidden" data-alt="A cute, smiling anime girl with blue hair, a symbol for the Anime Girl slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAGncznkUid1QpH9T9KqIJT2OcqYvl-K5xncKBGlvKg3eom5wEo07-PitolF1wvUSE1eRj022T2f3hvt1AWuCHdWoXxpnZMKZ63nvzpCyKBx-bRdzABOLIM_WQJ6yqmCHEf4cBv6HkPb5GJ0T4lw9ug1gK8xUWp_mYsaw8MKCTHN9XXF1JiubfuAJOVCcN4U-U5w3GpQ9y-qzBRCzfnGN7B5mnRg3y9YR1e3_7vq5EEqp6YzqA6Es8Yur4HUS1y69_zfGeeBbkipPw");'></div>
+</div>
+<div class="theme-symbol-container w-full aspect-auto rounded-lg flex-1">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=classic]]/design-root:flex hidden" data-alt="A sparkling diamond symbol for a slot machine." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBWsGf3LcijfKxpDfTsqW5sGhylQCosYk-x_2Zc6TUPpY_Dc4p2C98_N3kdN_QwzO3itDePcjjgy6GNKuVPBiHfqJyWvtvGaVQRGfoLsv2UGn3acjespJapzeP_HhqqA8ipFSFJSRkOMLQdLHVUpvsr8f0jKJOklRjX8JdZ4NlJF83QS7EKV9MQYabiZwQVaOxe8nkWLHEzdZuNP5v1ccOhCuNMw0-w5N-nSlZQXWe812o3jpagKMxaP9yGzWM6yT5GgZv_CgOVrmg");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=ancient-egypt]]/design-root:flex hidden" data-alt="A golden pyramid symbol against a desert background for the Ancient Egypt slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB8Q7ei9v8Lp86RXdHQ23jsym_bgcsxe8NmhXdhJgDfTckSJg1_WgtqVzcHEQKu3cB2MF3LkFrj7vHjrhktMxBX1eoKPswj-y1yaNs0bIFgAvzzSA4aTplR5bwlC-XYiiraRxEKrVd5K5TDUKV_Zql6be2_It-UFhJ-R_xy3D65ysd7WI4dMvDP0ckTB87E_bbujnI0yXjt__enAGb8JZUuroJShhZcpghI8kx2n_XXPpC3OmCu28yY87Vh67i_Bjz5oYp2JhQvjF4");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=anime-girl]]/design-root:flex hidden" data-alt="A pink heart symbol with sparkles, for the Anime Girl slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBkJa2P9YD91qZGelsiRE7XnK_4aNuMzTPUBG2_7x15VD2AO6via-sx1CJHVVdivaEBced4-D9QD5mCQKczdvcMVrKP0sANHoPCfJvnsnX6LFKuBdwNpBmksNpg88aiz6YBnKS_WAfSHAOX4JsJSByj0n5FWkIxznq2dm72Q0KjX2tx7FCZIBlIEisjaaUmqZtoz3-6RJ5x1KGS7tYXoifV88ux0M4LGcMRYqlayNV2fQzLjfXjBdDwYAghCngSII3I6SElFVMRW1A");'></div>
+</div>
+<div class="theme-symbol-container w-full aspect-auto rounded-lg flex-1 hidden sm:flex">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=classic]]/design-root:flex hidden" data-alt="A lucky number seven symbol for a slot machine." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAJIQjNlLujJFuApwnxmhuJ5HoNOoRvw-1sT6T3rQ-no7BcM7g-Ab9iYuuV1uV3U2jrqFLdc5lRSfSbiIAYGf6CQ8uRBA22ATPXGpMhgXRA0mwaZA8wUqzBYQBAkErs7HoE6EIVMAxh5YmffMfzB9chvtueSZizu9L8362TJXo9vNHOD2hBmcfX2YKMLHKBO7M2NZ-83DI0WUVNw7_dZap_ASmb54zTfmxBJJ9ZJ7cwn9FC5i-4L0S2Dgr3GGDhlyuc8OemYlCCcqY");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=ancient-egypt]]/design-root:flex hidden" data-alt="An ancient Egyptian hieroglyph symbol, the Eye of Horus, in gold." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB1ZTD5pb_1CLptzniqA1Fvvv7YQdF6iBSQ5gY6_6NaFu99gC_fzvecsIR5tJ2Z9QY9nriIjXNa1KUl1rBkUTQDd1s7ZFRHry7UNg2E-f_lapddnJ46AJucQwaxe7sIc_sACcYGByONVWpM2SU7Qt3qkKcTItkMMTwGwyVCPoXHP9u-x0Jo0-La7lQ_2ePlbmCvuuVtJRVzR76epcd1Y7a1yK3cI7q_lfP4XZd3-7X-VceNwdKIAB0T02F7gaxXe_0r4EqsQLp2en4");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=anime-girl]]/design-root:flex hidden" data-alt="A yellow sparkling star symbol for the Anime Girl slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuA3QRdg6L6CJrpsYbKtRkrfPIL7l-KDs-0NRKqCdT74wPKRvUCwU3zvzRaMTLF6dxvDFTUHzi8RQeCXqP5ko0kkjGgrKhMWYcNS3kr406W2axhy9HBzJR4a2W_hLfmmXx2l7cC5qD8GJY5jbZQp9BYp6AyxCGGlRbDn0mJBCfbdIhnaALVOChj0RQg4q31-_afsNLzyypjbDIzSrMCsj0lXtmQhICoIUPEs2CArGVwUq0Aed0UY43dSppYDZblvXL24Mk1SJSDWRl0");'></div>
+</div>
+<div class="theme-symbol-container w-full aspect-auto rounded-lg flex-1 hidden sm:flex">
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=classic]]/design-root:flex hidden" data-alt="A vibrant lemon symbol for a slot machine." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBgjakTf3pkPbhXK5m8TPckztu7JTqMZh5v73cskCNeM1G4ZsR60TyD5PK8OoSe88KVKM9AWBE-ErcMoPC4c9EHP4VzmofWLynwtgqDsjVDKvrUZtAEU0Mf_VX-8Ua5KzjzUHrDOZRmGKGv3EB3LSQps9GOJGQvqFV1TdvObtv77HNmMlHqHPsYjksO6BaXp2QN2x2SJWdk_y_Pc-J3tvl6Xz5TjsVwx9JuAlMTXQM3k0o3EveXetei3uWPuGKRFAi9gi8xYsCnncY");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=ancient-egypt]]/design-root:flex hidden" data-alt="A golden Ankh symbol, an Egyptian hieroglyph, for the Ancient Egypt slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBazuoSiUeupwKQ4OgE5PzKby5DwgI24_CVGhmYMTPve7_FpEIswl9XT-wvGhmPZqScwYdNhyLnLG9D5rSbZz91FmkzGeqBffwDf75uMPFN1CDdZWYmzYNarFpawoGzIRbfI6PqEt7vzAXdKvnrp53rKkqR_8A9lgazV0MEsOLBbvTgi70jCuGqNxitr8CLAoI-KhMX1rVytcLf8beZeedsXUCshrkS55XW5ydnZWzBEXviepcZAMaEZyAEAzGZaJrtiAmhBizsARw");'></div>
+<div class="w-full h-full bg-center bg-no-repeat bg-cover rounded-lg group-[[data-active-theme=anime-girl]]/design-root:flex hidden" data-alt="An anime girl with purple hair looking surprised, a symbol for the Anime Girl slot machine theme." style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBavYC90E56Z8Gjylo2a2I6jAmTcbCgCSJr6c-JtSE4-P-xOEn-_5FToyfcfIKSbegO68bZYWjVplAMVY76IXdP_7G6sTnU8G9Tjzo1mz7tdpyyxcu3KOpZKtvWTpkCpC5MIavm1i0Iw5WfeJBgWLOGswGnHxT41JKVSKVSPQs7xL91Y_ptugNKrhBPUFwrVsdqGIrb3iyAHSjinL6RrQP-c9e40hfW2Re3yLzd0dFKLQRfnMz5NiMnGjPReDG907fMS-0SzireEOM");'></div>
+</div>
+</div>
+</div>
+</div>
+<div class="hidden sm:flex flex-col items-center justify-start pl-4 pt-12 mt-4">
+<div class="relative w-16 h-56 flex items-start justify-center cursor-pointer group/lever">
+<div class="hidden group-[[data-active-theme=classic]]/design-root:flex w-full h-full flex-col items-center">
+<div class="absolute top-10 w-4 h-36 bg-gradient-to-r from-yellow-600 to-yellow-800 rounded-full shadow-inner"></div>
+<div class="absolute top-0 w-20 h-20 rounded-full bg-gradient-to-br from-yellow-400 to-amber-600 border-4 border-yellow-700 shadow-lg flex items-center justify-center group-hover/lever:from-yellow-300 group-hover/lever:to-amber-500 transition-all">
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-yellow-500 to-amber-700 shadow-xl group-active/lever:shadow-inner"></div>
+</div>
+<div class="absolute top-2 w-8 h-8 rounded-full bg-gradient-to-b from-white/30 to-transparent"></div>
+</div>
+<div class="hidden group-[[data-active-theme=ancient-egypt]]/design-root:flex w-full h-full flex-col items-center">
+<div class="absolute top-10 w-4 h-36 bg-gradient-to-r from-zinc-700 to-zinc-900 rounded-full shadow-inner bg-[url('https://www.transparenttextures.com/patterns/egyptian.png')] opacity-80"></div>
+<div class="absolute -top-1 w-20 h-24 flex items-center justify-center text-yellow-400 group-hover/lever:text-yellow-300 transition-colors">
+<svg class="w-full h-full drop-shadow-[0_2px_2px_rgba(0,0,0,0.8)]" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM12.75 6a.75.75 0 00-1.5 0v6h-1.5a.75.75 0 000 1.5h1.5v3.393A6.76 6.76 0 0112 20.25a6.76 6.76 0 01-.75-1.107V13.5h1.5a.75.75 0 000-1.5h-1.5V6z" fill-rule="evenodd"></path>
+<path d="M12 2.25a.75.75 0 01.75.75v.516A9.006 9.006 0 0121 12a9.006 9.006 0 01-8.25 8.484v.516a.75.75 0 01-1.5 0v-.516A9.006 9.006 0 013 12a9.006 9.006 0 018.25-8.484V3a.75.75 0 01.75-.75z"></path>
+</svg>
+</div>
+</div>
+<div class="hidden group-[[data-active-theme=anime-girl]]/design-root:flex w-full h-full flex-col items-center">
+<div class="absolute top-10 w-5 h-36 bg-gradient-to-r from-pink-300 to-fuchsia-400 rounded-full shadow-inner"></div>
+<div class="absolute -top-1 w-20 h-20 rounded-full bg-gradient-to-br from-pink-300 to-purple-400 border-4 border-white/50 shadow-lg flex items-center justify-center group-hover/lever:scale-105 transition-transform">
+<div class="w-16 h-16 rounded-full bg-gradient-to-br from-pink-400 to-fuchsia-500 shadow-xl group-active/lever:shadow-inner flex items-center justify-center text-white">
+<span class="material-symbols-outlined text-4xl drop-shadow-md group-hover/lever:animate-pulse">favorite</span>
+</div>
+</div>
+<div class="absolute top-16 -right-2 w-8 h-8 text-yellow-300 rotate-12 drop-shadow-lg">
+<span class="material-symbols-outlined text-4xl">star</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<h1 class="text-white tracking-light text-2xl sm:text-3xl md:text-[32px] font-bold leading-tight px-4 text-center pb-3 pt-6">YOU WON $500!</h1>
+<div class="flex flex-col items-center w-full px-4 py-3 max-w-[640px] space-y-4">
+<div class="w-full p-4 rounded-xl bg-black/20 space-y-4">
+<div class="flex items-center justify-between">
+<span class="text-base font-medium text-white/70">Bet Amount</span>
+<span class="text-xl font-bold text-white">$150.00</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="flex min-w-[40px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-white/5 hover:bg-white/10 text-white text-base font-bold shrink-0">
+<span class="material-symbols-outlined text-xl">remove</span>
+</button>
+<input class="w-full h-2 bg-white/10 rounded-full appearance-none cursor-pointer range-lg accent-primary" id="bet-slider" max="500" min="5" step="5" type="range" value="150"/>
+<button class="flex min-w-[40px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 w-10 bg-white/5 hover:bg-white/10 text-white text-base font-bold shrink-0">
+<span class="material-symbols-outlined text-xl">add</span>
+</button>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-4 gap-2">
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white/5 hover:bg-white/10 text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">-50</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white/5 hover:bg-white/10 text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">+50</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white/5 hover:bg-white/10 text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Min Bet</span>
+</button>
+<button class="flex min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-10 px-4 bg-white/5 hover:bg-white/10 text-white text-sm font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Max Bet</span>
+</button>
+</div>
+</div>
+<div class="flex w-full gap-3">
+<button class="flex flex-1 min-w-[84px] max-w-[480px] cursor-pointer items-center justify-center overflow-hidden rounded-lg h-14 px-6 bg-primary hover:bg-primary/90 text-white text-lg font-bold leading-normal tracking-[0.015em]">
+<span class="truncate">Spin</span>
+</button>
+</div>
+</div>
+</main>
+</div>
+</div>
+</div>
+<input class="peer hidden" id="history-toggle" type="checkbox"/>
+<label class="fixed bottom-5 right-5 z-20 flex cursor-pointer items-center justify-center rounded-full bg-primary h-14 w-14 text-white shadow-lg transition-transform hover:scale-110 peer-checked:bg-white/10 peer-checked:backdrop-blur-sm" for="history-toggle">
+<span class="material-symbols-outlined transition-transform peer-checked:rotate-45">history</span>
+</label>
+<div class="fixed inset-y-0 right-0 z-10 w-full max-w-sm translate-x-full transform bg-black/50 p-6 text-white backdrop-blur-md transition-transform duration-300 ease-in-out peer-checked:translate-x-0">
+<div class="flex h-full flex-col">
+<div class="flex items-center justify-between border-b border-white/10 pb-4">
+<h3 class="text-xl font-bold">Spin History</h3>
+<label class="cursor-pointer rounded-full p-2 hover:bg-white/10" for="history-toggle">
+<span class="material-symbols-outlined">close</span>
+</label>
+</div>
+<div class="flex-grow space-y-4 overflow-y-auto pt-4 pr-1">
+<div class="flex items-center justify-between rounded-lg bg-white/5 p-3">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/70">Bet: $150.00</span>
+<span class="text-lg font-bold text-green-400">Win</span>
+</div>
+<span class="text-xl font-bold text-green-400">+$500.00</span>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white/5 p-3">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/70">Bet: $100.00</span>
+<span class="text-lg font-bold text-red-500">Loss</span>
+</div>
+<span class="text-xl font-bold text-red-500">-$100.00</span>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white/5 p-3">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/70">Bet: $50.00</span>
+<span class="text-lg font-bold text-green-400">Win</span>
+</div>
+<span class="text-xl font-bold text-green-400">+$25.00</span>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white/5 p-3">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/70">Bet: $200.00</span>
+<span class="text-lg font-bold text-red-500">Loss</span>
+</div>
+<span class="text-xl font-bold text-red-500">-$200.00</span>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white/5 p-3">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/70">Bet: $10.00</span>
+<span class="text-lg font-bold text-red-500">Loss</span>
+</div>
+<span class="text-xl font-bold text-red-500">-$10.00</span>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white/5 p-3">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/70">Bet: $500.00</span>
+<span class="text-lg font-bold text-green-400">Jackpot!</span>
+</div>
+<span class="text-xl font-bold text-primary">+$10,000.00</span>
+</div>
+<div class="flex items-center justify-between rounded-lg bg-white/5 p-3">
+<div class="flex flex-col">
+<span class="text-sm font-medium text-white/70">Bet: $100.00</span>
+<span class="text-lg font-bold text-red-500">Loss</span>
+</div>
+<span class="text-xl font-bold text-red-500">-$100.00</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
