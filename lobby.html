@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <title>Spin Royale - Lobby</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com" rel="preconnect"/>
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#d41132",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221013",
+                    },
+                    fontFamily: {
+                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-dark font-display text-white">
+    <div class="relative min-h-screen flex flex-col">
+        <header class="flex items-center justify-between px-6 py-4 border-b border-white/10 bg-black/20 backdrop-blur-md sticky top-0 z-50">
+            <div class="flex items-center gap-4">
+                <div class="size-8 text-primary">
+                    <svg fill="none" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path clip-rule="evenodd" d="M12.0799 24L4 19.2479L9.95537 8.75216L18.04 13.4961L18.0446 4H29.9554L29.96 13.4961L38.0446 8.75216L44 19.2479L35.92 24L44 28.7521L38.0446 39.2479L29.96 34.5039L29.9554 44H18.0446L18.04 34.5039L9.95537 39.2479L4 28.7521L12.0799 24Z" fill="currentColor" fill-rule="evenodd"></path>
+                    </svg>
+                </div>
+                <h1 class="text-2xl font-bold tracking-wide">Spin Royale</h1>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="hidden md:flex items-center gap-4 bg-black/30 px-4 py-2 rounded-full border border-white/5">
+                    <span class="text-white/70 text-sm font-medium">Balance</span>
+                    <span class="text-green-400 font-bold">$1,250.00</span>
+                </div>
+                <button class="md:hidden p-2">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
+            </div>
+        </header>
+
+        <main class="flex-grow p-6 md:p-10 max-w-7xl mx-auto w-full">
+            <div class="mb-10">
+                <h2 class="text-3xl font-bold mb-6">Featured Games</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Slot Machine 1 -->
+                    <a href="casino_slot_machine_1/code.html" class="group relative aspect-video overflow-hidden rounded-xl border border-white/10 bg-black/20 hover:border-primary/50 transition-all duration-300">
+                        <div class="absolute inset-0 bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuAJIQjNlLujJFuApwnxmhuJ5HoNOoRvw-1sT6T3rQ-no7BcM7g-Ab9iYuuV1uV3U2jrqFLdc5lRSfSbiIAYGf6CQ8uRBA22ATPXGpMhgXRA0mwaZA8wUqzBYQBAkErs7HoE6EIVMAxh5YmffMfzB9chvtueSZizu9L8362TJXo9vNHOD2hBmcfX2YKMLHKBO7M2NZ-83DI0WUVNw7_dZap_ASmb54zTfmxBJJ9ZJ7cwn9FC5i-4L0S2Dgr3GGDhlyuc8OemYlCCcqY')] bg-cover bg-center opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"></div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold mb-1">Classic Slots</h3>
+                            <p class="text-white/60 text-sm">The original casino experience</p>
+                        </div>
+                        <div class="absolute top-4 right-4 bg-primary text-xs font-bold px-2 py-1 rounded uppercase tracking-wider">Hot</div>
+                    </a>
+
+                    <!-- Slot Machine 2 -->
+                    <a href="casino_slot_machine_2/code.html" class="group relative aspect-video overflow-hidden rounded-xl border border-white/10 bg-black/20 hover:border-primary/50 transition-all duration-300">
+                         <div class="absolute inset-0 bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuBgjakTf3pkPbhXK5m8TPckztu7JTqMZh5v73cskCNeM1G4ZsR60TyD5PK8OoSe88KVKM9AWBE-ErcMoPC4c9EHP4VzmofWLynwtgqDsjVDKvrUZtAEU0Mf_VX-8Ua5KzjzUHrDOZRmGKGv3EB3LSQps9GOJGQvqFV1TdvObtv77HNmMlHqHPsYjksO6BaXp2QN2x2SJWdk_y_Pc-J3tvl6Xz5TjsVwx9JuAlMTXQM3k0o3EveXetei3uWPuGKRFAi9gi8xYsCnncY')] bg-cover bg-center opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"></div>
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div>
+                        <div class="absolute bottom-0 left-0 p-6">
+                            <h3 class="text-xl font-bold mb-1">Fruit Frenzy</h3>
+                            <p class="text-white/60 text-sm">Juicy wins await!</p>
+                        </div>
+                    </a>
+
+                     <!-- Slot Machine 3 -->
+                     <a href="casino_slot_machine_3/code.html" class="group relative aspect-video overflow-hidden rounded-xl border border-white/10 bg-black/20 hover:border-primary/50 transition-all duration-300">
+                        <div class="absolute inset-0 bg-[url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEAvENNyty0brfbipM2B9xIfuqJn5jNcXIUdHyRgL3tylhOHEZ_gaZ9Q1ylYgTRtCQ0_tNJDNpeEd9QDZA3_2FHPmZfShy-odO6lhliW8YYpopqC0nrv6IC7CAVw4MLI76HbjnJxwTxcc3bi4WdyUQrgM7cAmBXYH7VXkNy3Mwh6tDnBkj9UIf2A1QGc0-89WHSk2LzydwZKr8L8GQjgVUo4FXM-6jKOZr0BI6a-LAN-sW3l8Y3s0yi3KFM63TozQzCaBfXLclE2U')] bg-cover bg-center opacity-70 group-hover:opacity-100 group-hover:scale-105 transition-all duration-500"></div>
+                       <div class="absolute inset-0 bg-gradient-to-t from-black/90 to-transparent"></div>
+                       <div class="absolute bottom-0 left-0 p-6">
+                           <h3 class="text-xl font-bold mb-1">Golden Bell</h3>
+                           <p class="text-white/60 text-sm">Ring in the riches</p>
+                       </div>
+                   </a>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                <a href="başarılar_ekranı/code.html" class="flex flex-col items-center justify-center p-8 rounded-xl border border-white/10 bg-gradient-to-br from-[#482329] to-background-dark hover:from-[#5a2b33] hover:to-[#2a1317] transition-all">
+                    <span class="material-symbols-outlined text-4xl mb-4 text-primary">emoji_events</span>
+                    <h3 class="text-xl font-bold mb-2">Achievements</h3>
+                    <p class="text-center text-white/60 text-sm">View your progress and earned badges</p>
+                </a>
+
+                <a href="günlük_bonuslar_ve_ödüller/code.html" class="flex flex-col items-center justify-center p-8 rounded-xl border border-white/10 bg-gradient-to-br from-[#482329] to-background-dark hover:from-[#5a2b33] hover:to-[#2a1317] transition-all">
+                    <span class="material-symbols-outlined text-4xl mb-4 text-primary">calendar_month</span>
+                    <h3 class="text-xl font-bold mb-2">Daily Bonus</h3>
+                    <p class="text-center text-white/60 text-sm">Collect your daily rewards</p>
+                </a>
+
+                <a href="sanal_para_mağazası/code.html" class="flex flex-col items-center justify-center p-8 rounded-xl border border-white/10 bg-gradient-to-br from-[#482329] to-background-dark hover:from-[#5a2b33] hover:to-[#2a1317] transition-all">
+                    <span class="material-symbols-outlined text-4xl mb-4 text-primary">shopping_bag</span>
+                    <h3 class="text-xl font-bold mb-2">Store</h3>
+                    <p class="text-center text-white/60 text-sm">Buy coins and power-ups</p>
+                </a>
+            </div>
+
+            <div>
+                <h2 class="text-2xl font-bold mb-6">More Games</h2>
+                <div class="flex flex-wrap gap-4">
+                     <a href="blackjack_masası_1/code.html" class="px-6 py-3 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all font-medium">Blackjack 1</a>
+                     <a href="blackjack_masası_2/code.html" class="px-6 py-3 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all font-medium">Blackjack 2</a>
+                     <a href="rulet_masası_1/code.html" class="px-6 py-3 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all font-medium">Roulette 1</a>
+                     <a href="rulet_masası_2/code.html" class="px-6 py-3 rounded-lg bg-white/5 border border-white/10 hover:bg-white/10 hover:border-white/20 transition-all font-medium">Roulette 2</a>
+                </div>
+            </div>
+        </main>
+
+        <footer class="p-6 text-center text-white/30 text-xs">
+            <p>&copy; 2024 Spin Royale Games. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>
